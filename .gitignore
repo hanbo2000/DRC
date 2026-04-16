@@ -1,0 +1,37 @@
+# OS
+.DS_Store
+
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Packaging/build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments (any subdirectory)
+.venv/
+.venv*/
+venv/
+env/
+.python-version
+
+# Conda/Mamba environments (any subdirectory)
+.mamba/
+conda-meta/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
